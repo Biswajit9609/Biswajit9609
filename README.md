@@ -6,7 +6,7 @@
 ---
 
 - 🔭 **I’m currently working on:** MedAlert – a smart pill dispenser with remote monitoring  
-- 🌱 **I’m currently learning:** Advanced Machine Learning, React with Tailwind, Embedded Linux  
+- 🌱 **I’m currently learning:** Advanced Machine Learning, AWS GraphQL, Embedded Linux  
 - 👯 **I’m looking to collaborate on:** IoT-based healthcare projects, Smart Automation systems  
 - 🤔 **I’m looking for help with:** Scalable backend architectures and AI model integration  
 - 💬 **Ask me about:** Web Development, IoT Projects, Arduino/ESP32, Machine Learning  
